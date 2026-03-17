@@ -1,0 +1,18 @@
+{
+  "name": "claude-hooks",
+  "version": "1.0.0",
+  "description": "A curated library of production Claude Code hooks with a one-command installer",
+  "main": "index.js",
+  "bin": {
+    "claude-hooks": "./bin/claude-hooks.js"
+  },
+  "scripts": {
+    "test": "node bin/claude-hooks.js list"
+  },
+  "keywords": ["claude", "claude-code", "hooks", "ai", "automation"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
